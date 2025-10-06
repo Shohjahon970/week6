@@ -1,6 +1,5 @@
 #include <iostream>
 using namespace std;
-
 //Problem1
 // double product(double num1,double num2) {
 //     return num1 * num2;
